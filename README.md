@@ -1,28 +1,152 @@
-# Sistem Kasir & Manajemen Bengkel Motor
+# Threeboys Motor Workshop Management System (Laravel)
 
-Sistem Informasi Kasir dan Manajemen Bengkel berbasis web yang dikembangkan menggunakan framework **Laravel**. Sistem ini dirancang khusus untuk menangani alur bisnis bengkel motor, mulai dari manajemen stok *sparepart*, layanan servis, transaksi kasir (penjualan & pembelian), hingga perhitungan komisi dan penggajian mekanik secara otomatis.
+## About the Project
 
-## 🚀 Fitur Utama
+This project is a redevelopment of the previous Threeboys Motor Workshop Management System, which was originally built using Native PHP.
 
-Sistem ini dilengkapi dengan berbagai fitur yang disesuaikan dengan kebutuhan operasional bengkel:
-- **Manajemen Barang & Servis:** Pencatatan stok barang (sparepart/oli) dengan batas minimum, dan pendaftaran jenis layanan servis.
-- **Kasir Penjualan (Point of Sale):** Fitur kasir yang dilengkapi dengan dukungan **Scanner Barcode** (alat fisik maupun kamera HP) untuk mempercepat transaksi.
-- **Kasir Pembelian (Restock):** Pencatatan belanja barang dari *supplier* yang terintegrasi langsung dengan penambahan stok otomatis.
-- **Penggajian Mekanik:** Sistem mutakhir untuk menghitung gaji mekanik berdasarkan dua tipe: **Gaji Bulanan** (Evaluasi KPI) dan **Komisi Persenan/Nominal** (Bisa dicairkan dengan riwayat yang rapi).
-- **Integrasi WhatsApp:** Pengiriman struk rincian komisi langsung ke nomor WhatsApp mekanik.
-- **Manajemen Pengguna (Role Base):** Pembatasan hak akses antara **Admin** (Akses Penuh) dan **Kasir** (Akses Terbatas).
+The application was rebuilt from scratch using the Laravel framework, including its database structure, application architecture, and user interface.
 
-## 💻 Kebutuhan Sistem
-- PHP >= 8.1
-- Composer
-- MySQL / MariaDB
-- Ekstensi PHP: BCMath, Ctype, Fileinfo, JSON, Mbstring, OpenSSL, PDO, Tokenizer, XML
+The project aims to provide a more organized and comprehensive solution for managing daily workshop operations, including cashier transactions, inventory, purchasing, mechanic commissions, payroll, and business reporting.
 
-## 🛠️ Panduan Instalasi (Localhost)
+Compared to the previous version, this application introduces improved dashboard visualizations, integrated master data management, barcode management, and automated mechanic payroll calculations.
 
-Jika Anda ingin menjalankan ulang proyek ini di komputer lokal (localhost), ikuti langkah-langkah berikut:
+## Background
 
-1. Ekstrak atau *Clone* *repository* proyek ini.
-2. Buka terminal pada direktori proyek dan jalankan perintah:
-   ```bash
-   composer install
+Three Boys Motor Workshop previously relied on manual processes for several operational activities, including financial recording, inventory management, and business monitoring.
+
+To address these challenges, I developed a web-based management system to digitize and organize workshop operations.
+
+This Laravel version represents a further development of the original application, with a redesigned interface, improved database structure, and additional features to support more efficient workshop management.
+
+## Features
+
+### Dashboard
+- Interactive dashboard with business performance summaries.
+- More specific and easy-to-understand data visualizations.
+- Sales and transaction charts.
+- Inventory monitoring and stock alerts.
+- Overview of workshop operational activities.
+
+### Cashier & Sales
+- Cashier and sales transaction management.
+- Recording and processing sales transactions.
+- Integration with item, service, and customer data.
+- Mechanic commission input using percentage-based or fixed-amount calculations.
+
+### Purchasing
+- Recording and managing purchase transactions.
+- Integration with supplier and inventory data.
+- Automatic stock updates based on purchasing activities.
+
+### Master Data Management
+- Unified item and service management.
+- Item inventory and stock management.
+- Service data management without inventory tracking.
+- Customer data management.
+- Supplier data management.
+- Mechanic data management.
+- User account management.
+
+### Barcode Management
+- Manual barcode input for items.
+- Automatic barcode generation through the application.
+- Barcode printing functionality to support item identification and cashier operations.
+
+### Mechanic Management & Payroll
+- Mechanic data management.
+- Support for different salary types, including monthly salary and percentage-based compensation.
+- Mechanic commission management.
+- Automated payroll calculations based on recorded sales transactions.
+- Payroll information management for workshop employees.
+
+### Reports
+- Sales reports.
+- Purchase reports.
+- Inventory and stock reports.
+- Transaction records for business monitoring.
+- Data to support workshop operational evaluation.
+
+### Workshop Profile Settings
+- Workshop profile management.
+- Configuration of workshop information.
+- Centralized management of business identity and profile details.
+
+### User Account & Security Management
+- User account management by administrators.
+- User account deletion.
+- Administrator-controlled password reset functionality.
+- Support for managing employee accounts when users forget their passwords.
+
+## Technology Used
+
+- **Framework:** Laravel
+- **Backend:** PHP
+- **Database:** MySQL
+- **Frontend:** HTML, CSS, JavaScript
+- **Additional Tools:** Barcode generation and printing
+
+## Project Objectives
+
+The main objectives of this project are:
+
+1. To redevelop the previous Native PHP application using the Laravel framework.
+2. To improve the application's database structure and user interface.
+3. To simplify workshop operations through integrated cashier and management features.
+4. To improve inventory management with barcode support.
+5. To provide more informative dashboard visualizations and business reports.
+6. To support mechanic commission management and automated payroll calculations.
+7. To improve user account management through administrator-controlled features.
+8. To support more organized and efficient workshop operations.
+
+## Business Insights and Opportunities
+
+The application provides workshop management with better access to operational information through digital records and dashboard visualizations.
+
+Some potential benefits include:
+
+- Monitoring sales performance through interactive charts.
+- Identifying items that need to be restocked.
+- Managing item and service transactions in one integrated system.
+- Tracking mechanic commissions and payroll calculations.
+- Reviewing purchasing and sales activities.
+- Supporting business decisions through more organized operational data.
+
+These features help reduce dependence on manual recording and provide a clearer overview of workshop activities.
+
+## Development Improvements
+
+Compared to the previous Native PHP version, this Laravel redevelopment introduces several improvements:
+
+| Previous Version | Laravel Version |
+|---|---|
+| Native PHP | Laravel Framework |
+| Original database structure | Redesigned database structure |
+| Previous user interface | Redesigned user interface |
+| Basic dashboard visualization | More interactive and specific charts |
+| Separate item and service management | Unified item and service management |
+| Basic inventory management | Barcode generation and stock reporting |
+| No dedicated mechanic payroll module | Mechanic commission and payroll management |
+| Basic user management | Administrator-controlled account management |
+
+## My Learning Experience
+
+Through this project, I gained experience in redeveloping an existing business application using the Laravel framework.
+
+I learned more about designing database structures, organizing application features, and implementing business processes into a web-based system.
+
+I also explored how digital solutions can support inventory management, cashier operations, employee compensation, and business performance monitoring.
+
+This project helped me further understand the relationship between business processes, information systems, and software development.
+
+## Project Information
+
+- **Project:** Threeboys Motor Workshop Management System
+- **Previous Version:** Native PHP
+- **Current Version:** Laravel
+- **Case Study:** Three Boys Motor Workshop
+- **Application Type:** Web-Based Workshop Management System
+- **Development Approach:** Redevelopment from Scratch
+
+---
+
+This project is an independent redevelopment of my previous academic project, originally developed as part of the Scientific Writing (Penulisan Ilmiah / PI) course at Universitas Gunadarma.
